@@ -1,21 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="#edf6f9"
     tools:context=".MainActivity">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_centerHorizontal="true"
-        android:text="Mini Quiz - Autor: Oliwia Borkowska"
-        android:textAlignment="center"
-        android:textColor="#05051c"
-        android:textSize="40dp"
-        android:layout_marginTop="40dp"/>
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -23,34 +15,53 @@
         android:layout_centerInParent="true"
         android:orientation="vertical">
 
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="50dp"
+            android:layout_marginBottom="50dp"
+            android:fontFamily="@font/andika"
+            android:text="Mini Quiz - Autor: Oliwia Borkowska"
+            android:textAlignment="center"
+            android:textColor="#0b5351"
+            android:textSize="40dp"
+            android:textStyle="bold" />
+
         <Button
+            android:id="@+id/QuizBegin"
             android:layout_width="match_parent"
             android:layout_height="100dp"
-            android:id="@+id/QuizBegin"
             android:layout_margin="20dp"
             android:width="50dp"
+            android:backgroundTint="#83c5be"
+            android:fontFamily="@font/andika"
             android:text="ROZPOCZNIJ QUIZ"
-            android:textSize="30dp"
-            android:backgroundTint="#c9c9ff"
-            android:textColor="#05051c"/>
+            android:textColor="#092327"
+            android:textSize="30dp" />
+
         <TextView
+            android:id="@+id/ScoreText"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:id="@+id/ScoreText"
+            android:fontFamily="@font/andika"
             android:text="Wynik: 0"
             android:textAlignment="center"
+            android:textColor="#0b5351"
             android:textSize="30dp"
-            android:textColor="#05051c"/>
+            android:layout_margin="10dp"/>
+
         <Button
-            android:layout_width="match_parent"
-            android:layout_height="60dp"
             android:id="@+id/ResetBtn"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
             android:layout_margin="20dp"
             android:width="50dp"
+            android:backgroundTint="#83c5be"
+            android:fontFamily="@font/andika"
             android:text="RESETUJ QUIZ"
-            android:textSize="25dp"
-            android:backgroundTint="#c9c9ff"
-            android:textColor="#05051c"/>
+            android:textColor="#092327"
+            android:textSize="25dp" />
     </LinearLayout>
 
-</RelativeLayout>
+</ScrollView>
