@@ -1,5 +1,6 @@
 package com.example.miniquizborkowska;
 
+import android.app.AlertDialog;
 import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
@@ -12,10 +13,13 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+import com.google.android.material.color.utilities.Score;
+
 public class MainActivity extends AppCompatActivity {
     private TextView ScoreText;
     private Button QuizBegin;
     private Button ResetBtn;
+    private int score = 0;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -34,8 +38,22 @@ public class MainActivity extends AppCompatActivity {
         QuizBegin.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                Intent Quiz = new Intent(MainActivity.this, QuizActivity.class);
-                startActivity(Quiz);
+                if(score > 0){
+                    new AlertDialog.Builder(MainActivity.this)
+                            .setMessage("Należy najpierw zresetować quiz, żeby uruchomić go ponownie!")
+                            .setPositiveButton("OK", null)
+                            .show();
+                }else{
+                    Intent Quiz = new Intent(MainActivity.this, QuizActivity.class);
+                    startActivityForResult(Quiz, 1);
+                }
+            }
+        });
+        ResetBtn.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                score = 0;
+                ScoreText.setText("Wynik: 0");
             }
         });
     }

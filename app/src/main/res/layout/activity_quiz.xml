@@ -12,7 +12,7 @@
         android:layout_height="wrap_content"
         android:id="@+id/Question"
         android:layout_margin="40dp"
-        android:text="fsdgdfg"
+        android:text=""
         android:textAlignment="center"
         android:textSize="30dp"
         android:layout_above="@id/QuestionsLayout"
@@ -28,21 +28,21 @@
             android:layout_height="70dp"
             android:id="@+id/AnswA"
             android:layout_margin="10dp"
-            android:text="A"
+            android:text=""
             android:textSize="20dp"/>
         <Button
             android:layout_width="match_parent"
             android:layout_height="70dp"
             android:id="@+id/AnswB"
             android:layout_margin="10dp"
-            android:text="A"
+            android:text=""
             android:textSize="20dp"/>
         <Button
             android:layout_width="match_parent"
             android:layout_height="70dp"
             android:id="@+id/AnswC"
             android:layout_margin="10dp"
-            android:text="A"
+            android:text=""
             android:textSize="20dp"/>
     </LinearLayout>
     <TextView
